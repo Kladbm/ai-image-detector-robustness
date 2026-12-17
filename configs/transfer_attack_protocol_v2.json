@@ -1,0 +1,47 @@
+{
+  "protocol_id": "aigid-transfer-evasion-v2",
+  "source_protocol_id": "aigid-linf-evasion-v1",
+  "artifact_representation": "lossless_8bit_rgb_png",
+  "artifact_identity_rule": "new_saved_lineage_with_whitebox_decision_reproduction",
+  "lineage_reason": "The original final white-box PNG files were not retained and exact SHA-256 regeneration failed because the CUDA gradient path was not configured for bitwise determinism.",
+  "reproduction_requirements": {
+    "same_source_image": true,
+    "same_source_checkpoint": true,
+    "same_attack_parameters_and_per_image_seed": true,
+    "source_clean_score_tolerance": 0.00001,
+    "source_adversarial_score_delta": "recorded_as_diagnostic_not_an_identity_requirement",
+    "source_decision_must_match_whitebox": true,
+    "new_png_sha256_must_be_saved": true,
+    "diagonal_target_control_required": true
+  },
+  "selection": {
+    "split": "test",
+    "common_selected_images": 800,
+    "synthetic_images_per_generator": 100,
+    "generators": 8
+  },
+  "attacks": {
+    "methods": ["fgsm", "pgd"],
+    "epsilon_pixel_levels": [1, 2, 4, 8],
+    "no_target_optimization": true
+  },
+  "primary_metric": {
+    "name": "transfer_asr_png",
+    "denominator": "source_clean_correct_and_target_clean_correct",
+    "success": "target_adversarial_score_strictly_less_than_fixed_clean_threshold",
+    "confidence_interval": "wilson_95_percent"
+  },
+  "diagnostics": {
+    "report_original_whitebox_hash_match": true,
+    "report_source_whitebox_success": true,
+    "report_conditional_rate_given_source_success": true,
+    "verify_diagonal_against_regenerated_source_score": true,
+    "report_generator_breakdown": true
+  },
+  "interpretation_notes": [
+    "Transfer results form a new artifact lineage and must not be described as scoring the discarded original white-box PNG bytes.",
+    "FGSM is the primary gradient-transfer analysis because it has no random start.",
+    "PGD evaluates transfer of the complete fixed procedure, including its random start.",
+    "For crop-based source models, PGD random noise outside the visible crop is not optimized by the source model and may affect a target model."
+  ]
+}

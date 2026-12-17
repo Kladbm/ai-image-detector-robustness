@@ -1,0 +1,4 @@
+image_id,path,label,generator,split,dataset
+real-example,data/raw/example/real.png,0,real,test,example
+fake-example,data/raw/example/fake.png,1,example-generator,test,example
+

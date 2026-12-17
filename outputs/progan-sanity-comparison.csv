@@ -1,0 +1,3 @@
+model,validation_real_n,validation_fake_n,test_real_n,test_fake_n,roc_auc,ci_95_low,ci_95_high,average_precision,balanced_accuracy,f1,threshold,meets_predefined_auc_0_99
+CNNDetection,200,200,800,800,1.0,1.0,1.0,1.0,0.9975,0.9974937343358395,0.9999566078186035,True
+UniversalFakeDetect,200,200,800,800,0.999996875,0.999984375,1.0,0.9999968827930175,0.99875,0.9987515605493134,0.6598423719406128,True

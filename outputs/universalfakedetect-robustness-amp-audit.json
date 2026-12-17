@@ -1,0 +1,17 @@
+{
+  "first": "C:\\University\\Diplom\\outputs\\universalfakedetect-robustness-audit-fp32",
+  "second": "C:\\University\\Diplom\\outputs\\universalfakedetect-robustness-audit-amp",
+  "score_count": 585,
+  "maximum_absolute_score_difference": 0.01328819990158081,
+  "mean_absolute_score_difference": 0.000948081650606652,
+  "first_threshold": 0.0647939145565033,
+  "second_threshold": 0.06585693359375,
+  "test_decision_count": 351,
+  "test_decision_disagreements": 0,
+  "maximum_metric_differences": {
+    "roc_auc": 2.220446049250313e-16,
+    "average_precision": 0.0009920634920635996,
+    "balanced_accuracy": 0.0,
+    "f1": 0.0
+  }
+}

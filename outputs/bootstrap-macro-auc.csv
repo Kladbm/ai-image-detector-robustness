@@ -1,0 +1,433 @@
+run,kind,model,precision,condition,slice,real_n,synthetic_n,roc_auc,ci_95_low,ci_95_high,bootstrap_replicates
+clean_cnndetection,clean,CNNDetection,FP32,clean,dalle2,800,800,0.649559375,0.62254921875,0.6759112890625,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,dalle3,800,800,0.109390625,0.09428902343750001,0.12585164062499996,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,glide,800,800,0.32384375,0.29757484375,0.35060171875,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,midjourney-v5,800,800,0.4063984375,0.37881796875,0.43417546874999996,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,stable-diffusion-1-3,800,800,0.37224921875,0.3452416796875,0.399836953125,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,stable-diffusion-1-4,800,800,0.3769296875,0.349353359375,0.40369242187500004,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,stable-diffusion-2,800,800,0.502125,0.474442734375,0.5310452343750001,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,stable-diffusion-xl,800,800,0.5480890625,0.5200827734375001,0.57564359375,5000
+clean_cnndetection,clean,CNNDetection,FP32,clean,macro,800,6400,0.41107314453125,0.3912125390625,0.43062611816406243,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,dalle2,800,800,0.9513453125,0.9411886328125,0.9604902734374999,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,dalle3,800,800,0.361853125,0.335338671875,0.38843859374999995,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,glide,800,800,0.726746875,0.7012258984375,0.7517459765625,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,midjourney-v5,800,800,0.6640453125,0.637161484375,0.69009359375,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,stable-diffusion-1-3,800,800,0.8706296875,0.853040078125,0.8873859375,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,stable-diffusion-1-4,800,800,0.8733421875,0.8562312890625,0.89030359375,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,stable-diffusion-2,800,800,0.89533125,0.879701171875,0.9104688281250001,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,stable-diffusion-xl,800,800,0.8484625,0.8292646875,0.867003203125,5000
+clean_universalfakedetect,clean,UniversalFakeDetect,FP32,clean,macro,800,6400,0.7739695312500001,0.7590651025390626,0.788328310546875,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,dalle2,800,800,0.71159375,0.6867119140625,0.736433203125,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,dalle3,800,800,0.914121875,0.9002917187499999,0.9276519140625,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,glide,800,800,0.949225,0.9391287109375,0.9589350390625,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,midjourney-v5,800,800,0.85643125,0.838454140625,0.8737578515625,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,stable-diffusion-1-3,800,800,0.98476875,0.9802839453125,0.9888969140625,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,stable-diffusion-1-4,800,800,0.984659375,0.980306171875,0.9887751953124999,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,stable-diffusion-2,800,800,0.8529734375,0.8347890625,0.8710816015625,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,stable-diffusion-xl,800,800,0.96593125,0.9580763671875,0.9733676953124999,5000
+clean_community_forensics_224,clean,Community Forensics 224,FP32,clean,macro,800,6400,0.9024630859375,0.893571826171875,0.9112852734375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,dalle2,800,800,0.61655078125,0.5891163671874999,0.643864296875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,dalle3,800,800,0.117553125,0.10210035156250001,0.13443796874999997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,glide,800,800,0.2867203125,0.26177953125000003,0.31245507812499995,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,midjourney-v5,800,800,0.46532265625,0.43761525390625,0.493011953125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,stable-diffusion-1-3,800,800,0.404934375,0.37749609375000004,0.4334169140625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,stable-diffusion-1-4,800,800,0.404778125,0.377328671875,0.431947890625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,stable-diffusion-2,800,800,0.581790625,0.55408265625,0.609460625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,stable-diffusion-xl,800,800,0.61841875,0.5908826953124999,0.6448659375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s1,macro,800,6400,0.43700859375,0.41772430419921874,0.4565863305664062,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,dalle2,800,800,0.4985140625,0.470746640625,0.5273940234375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,dalle3,800,800,0.104309375,0.08981515625,0.11980499999999997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,glide,800,800,0.25608125,0.232971484375,0.2804073828125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,midjourney-v5,800,800,0.483625,0.4551421484375,0.5122065625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,stable-diffusion-1-3,800,800,0.3674765625,0.3406699609375,0.39518312499999997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,stable-diffusion-1-4,800,800,0.359609375,0.3327986328125,0.3864267578125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,stable-diffusion-2,800,800,0.6025484375,0.5750426953125,0.630593828125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,stable-diffusion-xl,800,800,0.654453125,0.628248359375,0.6808677734374999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s3,macro,800,6400,0.4158271484375,0.397805927734375,0.43452703125000003,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,dalle2,800,800,0.4096796875,0.38256119140625,0.4372383203125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,dalle3,800,800,0.250446875,0.228461015625,0.2745625390625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,glide,800,800,0.261371875,0.237215625,0.28571525390625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,midjourney-v5,800,800,0.576534375,0.5483960156250001,0.6049346679687501,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,stable-diffusion-1-3,800,800,0.45896171875,0.43081251953125,0.4867212109375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,stable-diffusion-1-4,800,800,0.4449828125,0.4176904296875,0.47246968749999996,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,stable-diffusion-2,800,800,0.63971328125,0.6131730859375,0.6673226757812499,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,stable-diffusion-xl,800,800,0.740015625,0.71587013671875,0.7642688671875001,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,blur_s5,macro,800,6400,0.47271328125,0.4543645751953125,0.49107513671875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,dalle2,800,800,0.64958046875,0.6225452734375001,0.67594595703125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,dalle3,800,800,0.1093875,0.0942796875,0.12584210937499998,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,glide,800,800,0.323825,0.29755152343749997,0.3505657421875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,midjourney-v5,800,800,0.406384375,0.3788357421875,0.43417269531249997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,stable-diffusion-1-3,800,800,0.3722484375,0.345246015625,0.399818515625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,stable-diffusion-1-4,800,800,0.3769265625,0.34935984375,0.40368953124999996,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,stable-diffusion-2,800,800,0.50215,0.47443117187500006,0.5310742187499999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,stable-diffusion-xl,800,800,0.5480921875,0.5200546484374999,0.5756458593749999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,clean,macro,800,6400,0.41107431640625,0.39121755859375,0.43061723144531244,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,dalle2,800,800,0.6579265625,0.6312511328125,0.68421015625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,dalle3,800,800,0.113840625,0.09859308593750002,0.1308801171875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,glide,800,800,0.3344359375,0.30830609375,0.36154378906249995,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,midjourney-v5,800,800,0.3888796875,0.36199015625000003,0.416491640625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,stable-diffusion-1-3,800,800,0.49556875,0.46678453125,0.524797734375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,stable-diffusion-1-4,800,800,0.4995984375,0.471457578125,0.5273631249999999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,stable-diffusion-2,800,800,0.567328125,0.5397144140625,0.595361171875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,stable-diffusion-xl,800,800,0.5851828125,0.5575483984375,0.6132734765625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7,macro,800,6400,0.45534511718750004,0.43550746582031247,0.47507029296875003,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,dalle2,800,800,0.4610734375,0.43312812500000003,0.490330546875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,dalle3,800,800,0.43785625,0.4099903125,0.4661608984374999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,glide,800,800,0.4914296875,0.4634621484375,0.51982578125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,midjourney-v5,800,800,0.56315,0.534071640625,0.591593984375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-1-3,800,800,0.55329375,0.525071875,0.5816862109375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-1-4,800,800,0.58145078125,0.5536727343750001,0.6091829296875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-2,800,800,0.781546875,0.7584640234375001,0.8036988671875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-xl,800,800,0.670465625,0.6430433984375,0.6967465234375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.7__downscale_112__jpeg_q30,macro,800,6400,0.56753330078125,0.548974599609375,0.5870044018554688,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,dalle2,800,800,0.660090625,0.6338858203125,0.6861596875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,dalle3,800,800,0.1011640625,0.086655546875,0.11688636718749999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,glide,800,800,0.4135640625,0.38561535156250004,0.441936015625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,midjourney-v5,800,800,0.4164125,0.3884208203125,0.444378828125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,stable-diffusion-1-3,800,800,0.37148125,0.34454046875,0.3998912890625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,stable-diffusion-1-4,800,800,0.3732453125,0.3463246875,0.40083253906249994,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,stable-diffusion-2,800,800,0.5266265625,0.49851671875000003,0.5559736328124999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,stable-diffusion-xl,800,800,0.5626125,0.5348960546875,0.58993703125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,crop_0.9,macro,800,6400,0.42814960937499996,0.4079662109375,0.4480400244140625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,dalle2,800,800,0.422903125,0.395208359375,0.45093324218749997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,dalle3,800,800,0.3575484375,0.33053265625,0.38473066406249995,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,glide,800,800,0.436228125,0.4084453125,0.46468624999999997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,midjourney-v5,800,800,0.51763125,0.489701484375,0.547031640625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,stable-diffusion-1-3,800,800,0.5156234375,0.4877919921875,0.544875078125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,stable-diffusion-1-4,800,800,0.524171875,0.49572570312500003,0.5521818359374999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,stable-diffusion-2,800,800,0.7699484375,0.7463826171875001,0.7926410546875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,stable-diffusion-xl,800,800,0.61412421875,0.587048046875,0.6421042578125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112,macro,800,6400,0.51977236328125,0.5006497949218749,0.5398953417968749,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,dalle2,800,800,0.42989375,0.401983984375,0.4581711328125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,dalle3,800,800,0.4089203125,0.380877421875,0.4372425,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,glide,800,800,0.4505390625,0.4231081640625,0.47910125000000003,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,midjourney-v5,800,800,0.5336109375,0.505758984375,0.5615785546875001,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,stable-diffusion-1-3,800,800,0.5460484375,0.5174792578124999,0.5753117968749999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,stable-diffusion-1-4,800,800,0.5527140625,0.5250557421875001,0.58036484375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,stable-diffusion-2,800,800,0.780009375,0.7576932031250001,0.8013142187500001,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,stable-diffusion-xl,800,800,0.6372953125,0.610385859375,0.664526171875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_112__jpeg_q65,macro,800,6400,0.54237890625,0.5234580712890625,0.5617222167968751,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,dalle2,800,800,0.42816171875,0.399885703125,0.45703806640625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,dalle3,800,800,0.39124453125,0.3629168359375,0.41968228515624995,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,glide,800,800,0.37111328125,0.34388613281249997,0.39865999999999996,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,midjourney-v5,800,800,0.53177734375,0.50330970703125,0.55952955078125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,stable-diffusion-1-3,800,800,0.482090625,0.4546454296875,0.5115442968749999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,stable-diffusion-1-4,800,800,0.49595625,0.46731537109375,0.523498359375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,stable-diffusion-2,800,800,0.74945390625,0.7253868359375001,0.7722645703125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,stable-diffusion-xl,800,800,0.60935859375,0.58206220703125,0.63731841796875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,downscale_64,macro,800,6400,0.50739453125,0.48789825439453127,0.5266715234375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,dalle2,800,800,0.739296875,0.7155119921875001,0.7639225390625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,dalle3,800,800,0.23424375,0.2120779296875,0.259120703125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,glide,800,800,0.3559234375,0.32885246093750004,0.3834087890625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,midjourney-v5,800,800,0.53966875,0.511231171875,0.5680028515625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,stable-diffusion-1-3,800,800,0.42089375,0.39336156250000004,0.4488899609375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,stable-diffusion-1-4,800,800,0.4315546875,0.4042415234375,0.4596735546875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,stable-diffusion-2,800,800,0.669065625,0.643083359375,0.6958038671875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,stable-diffusion-xl,800,800,0.7111875,0.6863494531250001,0.7357871484375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q30,macro,800,6400,0.512729296875,0.49373367187499995,0.5325579833984375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,dalle2,800,800,0.7277125,0.703254921875,0.7525228515624999,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,dalle3,800,800,0.1898171875,0.16922437499999998,0.21197710937499997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,glide,800,800,0.3508390625,0.3242366015625,0.37781644531249997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,midjourney-v5,800,800,0.4660140625,0.43775281250000003,0.49433308593749997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,stable-diffusion-1-3,800,800,0.3971734375,0.37002953125,0.4257519921875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,stable-diffusion-1-4,800,800,0.4050015625,0.37732335937500006,0.4332527734375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,stable-diffusion-2,800,800,0.6172484375,0.5897027734375,0.6448350390625,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,stable-diffusion-xl,800,800,0.6448921875,0.6183560156250001,0.67151125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q65,macro,800,6400,0.47483730468749996,0.4550214892578125,0.49501627929687503,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,dalle2,800,800,0.6909765625,0.6647962109375,0.717253359375,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,dalle3,800,800,0.1591953125,0.14055296875,0.17955968749999998,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,glide,800,800,0.3482578125,0.3219857421875,0.37531207031249997,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,midjourney-v5,800,800,0.4344640625,0.406531015625,0.46295367187500003,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,stable-diffusion-1-3,800,800,0.3920046875,0.3647624609375,0.41987503906249996,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,stable-diffusion-1-4,800,800,0.3986796875,0.3709246875,0.4270907421875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,stable-diffusion-2,800,800,0.5795484375,0.5517012109375,0.6081805078125,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,stable-diffusion-xl,800,800,0.584721875,0.556860703125,0.6123407421875,5000
+robustness_cnndetection,robustness,CNNDetection,FP32,jpeg_q90,macro,800,6400,0.4484810546875,0.42829350585937503,0.46865138671875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,dalle2,800,800,0.9062515625,0.89162412109375,0.92033509765625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,dalle3,800,800,0.29360546875,0.26895287109375,0.31886648437500004,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,glide,800,800,0.5707671875,0.54218716796875,0.59920138671875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,midjourney-v5,800,800,0.48512734375,0.45641654296875,0.5140512890625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,stable-diffusion-1-3,800,800,0.58179296875,0.5540430859375,0.610001015625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,stable-diffusion-1-4,800,800,0.59033046875,0.5623959375,0.61904068359375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,stable-diffusion-2,800,800,0.78958671875,0.76764693359375,0.8116854101562501,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,stable-diffusion-xl,800,800,0.73404765625,0.7095034765625,0.75886875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s1,macro,800,6400,0.618938671875,0.6006996850585938,0.6370885424804686,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,dalle2,800,800,0.73012890625,0.705536640625,0.7542393749999999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,dalle3,800,800,0.43130234375,0.404007578125,0.45925941406250004,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,glide,800,800,0.393440625,0.36505982421875,0.4213521875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,midjourney-v5,800,800,0.4705125,0.44273951171875,0.4990628125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,stable-diffusion-1-3,800,800,0.484775,0.45630820312500003,0.5125751171875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,stable-diffusion-1-4,800,800,0.4815625,0.45339341796875,0.51028048828125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,stable-diffusion-2,800,800,0.7113703125,0.68661111328125,0.7360711132812499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,stable-diffusion-xl,800,800,0.6139140625,0.5863296679687501,0.64185283203125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s3,macro,800,6400,0.53962578125,0.519137587890625,0.5599619018554688,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,dalle2,800,800,0.59711875,0.5702393359375,0.62455708984375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,dalle3,800,800,0.44966171875,0.42235113281250003,0.47758701171875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,glide,800,800,0.343571875,0.31700509765625,0.37036273437499995,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,midjourney-v5,800,800,0.4526171875,0.4239830078125,0.48118158203125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,stable-diffusion-1-3,800,800,0.4196390625,0.3915409375,0.44837089843749994,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,stable-diffusion-1-4,800,800,0.408428125,0.37931216796875,0.43626646484375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,stable-diffusion-2,800,800,0.58454921875,0.5559092382812499,0.61207423828125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,stable-diffusion-xl,800,800,0.51734453125,0.4896158203125,0.5454440820312499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,blur_s5,macro,800,6400,0.47161630859375,0.45060683349609376,0.49214133300781243,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,dalle2,800,800,0.95146953125,0.9412833984375,0.96059166015625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,dalle3,800,800,0.36173046875,0.33530892578125,0.3882812109375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,glide,800,800,0.726784375,0.7012387109375,0.75179818359375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,midjourney-v5,800,800,0.66381640625,0.6369776953125,0.6898899414062499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,stable-diffusion-1-3,800,800,0.870703125,0.85302572265625,0.88740947265625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,stable-diffusion-1-4,800,800,0.87338515625,0.8562056445312499,0.8903558203125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,stable-diffusion-2,800,800,0.895315625,0.8796861328125001,0.9104567968749999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,stable-diffusion-xl,800,800,0.84835625,0.82913189453125,0.8669680078125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,clean,macro,800,6400,0.7739451171875,0.7590313598632813,0.7883251684570314,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,dalle2,800,800,0.95118984375,0.9411509179687501,0.96043458984375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,dalle3,800,800,0.372290625,0.34565998046875,0.39901999999999993,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,glide,800,800,0.8627375,0.84364986328125,0.88125365234375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,midjourney-v5,800,800,0.66347421875,0.63650234375,0.6900007421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,stable-diffusion-1-3,800,800,0.87151640625,0.8538378515625,0.88795873046875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,stable-diffusion-1-4,800,800,0.8744015625,0.8573849609375,0.89119701171875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,stable-diffusion-2,800,800,0.896946875,0.8812924023437501,0.9119506640625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,stable-diffusion-xl,800,800,0.84883515625,0.82969322265625,0.867136640625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7,macro,800,6400,0.7926740234375,0.7785911572265625,0.8067811425781249,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,dalle2,800,800,0.5484609375,0.5202740234375001,0.57726326171875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,dalle3,800,800,0.50407734375,0.47579898437499996,0.5319687890625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,glide,800,800,0.58357578125,0.55426931640625,0.6119174999999999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,midjourney-v5,800,800,0.31409921875,0.28841636718749997,0.33965318359374996,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-1-3,800,800,0.5374734375,0.50808833984375,0.5663472070312501,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-1-4,800,800,0.54293125,0.51521677734375,0.57083462890625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-2,800,800,0.7311109375,0.7062166796874999,0.755280859375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-xl,800,800,0.48827734375,0.46025306640624997,0.51731244140625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.7__downscale_112__jpeg_q30,macro,800,6400,0.53125078125,0.5108474633789062,0.551646953125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,dalle2,800,800,0.95134140625,0.9411340625,0.9604787890625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,dalle3,800,800,0.36060390625,0.33444001953125,0.38708548828124983,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,glide,800,800,0.7277046875,0.7024175781249999,0.75293677734375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,midjourney-v5,800,800,0.6647328125,0.63769828125,0.6906381640625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,stable-diffusion-1-3,800,800,0.875490625,0.8582934375,0.89170673828125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,stable-diffusion-1-4,800,800,0.8741125,0.85695294921875,0.89120103515625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,stable-diffusion-2,800,800,0.89559609375,0.880068203125,0.91078203125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,stable-diffusion-xl,800,800,0.84902265625,0.8300124609375,0.8676137109375001,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,crop_0.9,macro,800,6400,0.7748255859375,0.7598904467773439,0.789337412109375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,dalle2,800,800,0.534734375,0.5062497070312499,0.5635412890625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,dalle3,800,800,0.38525078125,0.35809263671875,0.41362015625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,glide,800,800,0.667228125,0.63980447265625,0.69346736328125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,midjourney-v5,800,800,0.3054125,0.28054087890625,0.33218451171874996,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,stable-diffusion-1-3,800,800,0.53294140625,0.5044282812499999,0.56097369140625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,stable-diffusion-1-4,800,800,0.5243484375,0.4970257421875,0.55206337890625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,stable-diffusion-2,800,800,0.73415390625,0.70961767578125,0.75779384765625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,stable-diffusion-xl,800,800,0.4734578125,0.44496568359375,0.503091015625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112,macro,800,6400,0.51969091796875,0.5006393237304688,0.5385867749023437,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,dalle2,800,800,0.55586875,0.52761044921875,0.58515732421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,dalle3,800,800,0.5472984375,0.519071484375,0.5753008398437499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,glide,800,800,0.65221484375,0.62529232421875,0.67969732421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,midjourney-v5,800,800,0.33334609375,0.3074721484375,0.3609140234375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,stable-diffusion-1-3,800,800,0.59314765625,0.5651508593750001,0.62170166015625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,stable-diffusion-1-4,800,800,0.57417734375,0.5471459375,0.6024003515625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,stable-diffusion-2,800,800,0.7599828125,0.73586423828125,0.7828657421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,stable-diffusion-xl,800,800,0.50478984375,0.47641949218749996,0.53548232421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_112__jpeg_q65,macro,800,6400,0.56510322265625,0.5455421801757813,0.5850190161132813,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,dalle2,800,800,0.5266390625,0.4985593359375,0.55550232421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,dalle3,800,800,0.56173203125,0.53334482421875,0.58942435546875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,glide,800,800,0.5105640625,0.48173332031250005,0.5394932031249999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,midjourney-v5,800,800,0.29328671875,0.26757724609375,0.31933361328125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,stable-diffusion-1-3,800,800,0.4596921875,0.4306458984375,0.48805263671875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,stable-diffusion-1-4,800,800,0.46016796875,0.4321679296875,0.48815677734375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,stable-diffusion-2,800,800,0.693625,0.66709509765625,0.7190873828125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,stable-diffusion-xl,800,800,0.4411640625,0.4127370703125,0.47020058593749997,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,downscale_64,macro,800,6400,0.49335888671875,0.4735523486328124,0.5134150366210937,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,dalle2,800,800,0.8780046875,0.8612203125,0.8939633984375001,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,dalle3,800,800,0.43029375,0.4030809765625,0.45889833984375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,glide,800,800,0.5084515625,0.48010369140625,0.5375615234375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,midjourney-v5,800,800,0.50205546875,0.47380296875,0.5303301171874999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,stable-diffusion-1-3,800,800,0.5637125,0.5347968359375,0.5929337109375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,stable-diffusion-1-4,800,800,0.56481796875,0.53612021484375,0.59376896484375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,stable-diffusion-2,800,800,0.808459375,0.7877816601562501,0.82918955078125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,stable-diffusion-xl,800,800,0.70734375,0.681705,0.73190408203125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q30,macro,800,6400,0.6203923828125,0.6011443310546875,0.63960978515625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,dalle2,800,800,0.9179984375,0.90415853515625,0.9304108984374999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,dalle3,800,800,0.43846640625,0.41077109375000004,0.46755146484375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,glide,800,800,0.57899296875,0.55117908203125,0.6077809375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,midjourney-v5,800,800,0.52526953125,0.4972591796875,0.5539380859374999,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,stable-diffusion-1-3,800,800,0.62497890625,0.597015078125,0.65290216796875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,stable-diffusion-1-4,800,800,0.6240828125,0.59651779296875,0.6517990429687499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,stable-diffusion-2,800,800,0.835696875,0.81622177734375,0.855066796875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,stable-diffusion-xl,800,800,0.75242734375,0.72833763671875,0.77575986328125,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q65,macro,800,6400,0.6622391601562501,0.6439831835937501,0.6805149633789062,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,dalle2,800,800,0.938321875,0.9267899804687499,0.94889296875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,dalle3,800,800,0.52582890625,0.49870476562500005,0.5539000195312499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,glide,800,800,0.72179375,0.6964859375,0.7466054492187499,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,midjourney-v5,800,800,0.59388125,0.5650475195312501,0.6220030078125001,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,stable-diffusion-1-3,800,800,0.74301171875,0.71823505859375,0.7669268359375,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,stable-diffusion-1-4,800,800,0.74241796875,0.7176206835937501,0.76734478515625,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,stable-diffusion-2,800,800,0.8717640625,0.85443046875,0.8887931250000001,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,stable-diffusion-xl,800,800,0.82157578125,0.8007401171874999,0.8421857421875,5000
+robustness_universalfakedetect,robustness,UniversalFakeDetect,AMP,jpeg_q90,macro,800,6400,0.7448244140625,0.7276187304687499,0.7615030200195313,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,dalle2,800,800,0.7125578125,0.6878227734375,0.7375595312500001,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,dalle3,800,800,0.9166609375,0.9031011718749999,0.93001109375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,glide,800,800,0.9243328125,0.9118561328125,0.9365330859375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,midjourney-v5,800,800,0.8612046875,0.84352359375,0.8785220703125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,stable-diffusion-1-3,800,800,0.99215625,0.9892625,0.9947547265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,stable-diffusion-1-4,800,800,0.9921109375,0.9892732812499999,0.994665625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,stable-diffusion-2,800,800,0.87185,0.855176328125,0.888616484375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,stable-diffusion-xl,800,800,0.97083046875,0.9637713085937499,0.9774477148437499,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s1,macro,800,6400,0.90521298828125,0.8967603222656251,0.9137272167968751,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,dalle2,800,800,0.698784375,0.67298578125,0.7239064453125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,dalle3,800,800,0.92696953125,0.914128359375,0.9393817578124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,glide,800,800,0.95851875,0.949576484375,0.9669677734375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,midjourney-v5,800,800,0.8349359375,0.8155240625000001,0.85389875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,stable-diffusion-1-3,800,800,0.9668296875,0.959362265625,0.9740520703125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,stable-diffusion-1-4,800,800,0.9654390625,0.9576070703125,0.9728487890625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,stable-diffusion-2,800,800,0.84289296875,0.8241855859375,0.8617204687500001,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,stable-diffusion-xl,800,800,0.9518578125,0.942239921875,0.9612581640625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s3,macro,800,6400,0.8932785156249999,0.883910615234375,0.9025901733398438,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,dalle2,800,800,0.66786171875,0.64200302734375,0.69305802734375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,dalle3,800,800,0.86796796875,0.8505225390625001,0.8852158203124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,glide,800,800,0.91314765625,0.8988377734375,0.9267274218749999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,midjourney-v5,800,800,0.7259984375,0.701377890625,0.750082890625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,stable-diffusion-1-3,800,800,0.92507734375,0.9124108203125,0.93696263671875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,stable-diffusion-1-4,800,800,0.91688203125,0.90336302734375,0.92956255859375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,stable-diffusion-2,800,800,0.7355140625,0.7122694921875,0.7587456640625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,stable-diffusion-xl,800,800,0.8821765625,0.8657816406250001,0.897783125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,blur_s5,macro,800,6400,0.82932822265625,0.8155891625976563,0.8425190698242188,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,dalle2,800,800,0.71159765625,0.68671369140625,0.7364347265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,dalle3,800,800,0.914121875,0.9002917187499999,0.9276519140625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,glide,800,800,0.949225,0.9391287109375,0.9589350390625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,midjourney-v5,800,800,0.85643125,0.838454140625,0.8737578515625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,stable-diffusion-1-3,800,800,0.98476875,0.9802839453125,0.9888969140625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,stable-diffusion-1-4,800,800,0.984659375,0.980306171875,0.9887751953124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,stable-diffusion-2,800,800,0.8529734375,0.8347890625,0.8710816015625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,stable-diffusion-xl,800,800,0.96593125,0.9580763671875,0.9733676953124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,clean,macro,800,6400,0.9024635742187499,0.8935724121093751,0.9112852734375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,dalle2,800,800,0.763703125,0.7409242968749999,0.785720625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,dalle3,800,800,0.9577421875,0.9485557421874999,0.9658297265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,glide,800,800,0.9717734375,0.9640983984375,0.9787459765625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,midjourney-v5,800,800,0.936703125,0.92561859375,0.947192890625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,stable-diffusion-1-3,800,800,0.985284375,0.9807325390625,0.9893422265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,stable-diffusion-1-4,800,800,0.9892546875,0.9857389062499999,0.9923798046875001,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,stable-diffusion-2,800,800,0.9504171875,0.9407951953125,0.959290703125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,stable-diffusion-xl,800,800,0.98483125,0.9802310546875,0.9889766015625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7,macro,800,6400,0.942463671875,0.9363358544921876,0.9482834423828124,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,dalle2,800,800,0.4923765625,0.46393011718750005,0.52062,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,dalle3,800,800,0.5332734375,0.50452171875,0.5617144140625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,glide,800,800,0.637325,0.61061171875,0.6644785937500001,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,midjourney-v5,800,800,0.4797359375,0.4517216796875,0.5078520703124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-1-3,800,800,0.599525,0.5728637109375001,0.6270033203125001,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-1-4,800,800,0.587365625,0.559567109375,0.6142734765625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-2,800,800,0.64085390625,0.61448443359375,0.66751185546875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,stable-diffusion-xl,800,800,0.61122109375,0.58375529296875,0.63828451171875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.7__downscale_112__jpeg_q30,macro,800,6400,0.5727095703125,0.5530581274414063,0.5924286572265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,dalle2,800,800,0.734928125,0.71061078125,0.759084609375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,dalle3,800,800,0.9316875,0.9196701953124999,0.9429700390625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,glide,800,800,0.9559671875,0.9465665625,0.9648284375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,midjourney-v5,800,800,0.8849640625,0.868356796875,0.90014953125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,stable-diffusion-1-3,800,800,0.98137265625,0.9762873828124999,0.98594546875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,stable-diffusion-1-4,800,800,0.983375,0.9785593359375,0.987721875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,stable-diffusion-2,800,800,0.8861890625,0.870320390625,0.901210859375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,stable-diffusion-xl,800,800,0.9715515625,0.964688984375,0.97801421875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,crop_0.9,macro,800,6400,0.91625439453125,0.9080247998046874,0.9242333789062499,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,dalle2,800,800,0.6981828125,0.6722187500000001,0.722843984375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,dalle3,800,800,0.8936203125,0.8775060156250001,0.9090682421875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,glide,800,800,0.92659375,0.9131137500000001,0.9393225390625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,midjourney-v5,800,800,0.832296875,0.8120852734375,0.8516064453125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,stable-diffusion-1-3,800,800,0.9660296875,0.958167890625,0.9732751171875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,stable-diffusion-1-4,800,800,0.9670234375,0.9594527734375,0.9739737109375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,stable-diffusion-2,800,800,0.7611734375,0.7387741796874999,0.7836680859375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,stable-diffusion-xl,800,800,0.9438984375,0.9332498828125,0.954054765625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112,macro,800,6400,0.87360234375,0.8634576513671877,0.8834140771484376,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,dalle2,800,800,0.61734375,0.5899466796875,0.6441850390625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,dalle3,800,800,0.788340625,0.766293671875,0.809534375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,glide,800,800,0.8022578125,0.7811266796874999,0.8231522265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,midjourney-v5,800,800,0.6322796875,0.6052556640625001,0.6588617578125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,stable-diffusion-1-3,800,800,0.74733125,0.7233292578125,0.7696774609375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,stable-diffusion-1-4,800,800,0.7525546875,0.728516875,0.7757484375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,stable-diffusion-2,800,800,0.7379078125,0.7139033984375001,0.762089140625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,stable-diffusion-xl,800,800,0.7769359375,0.754686875,0.7989726953124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_112__jpeg_q65,macro,800,6400,0.7318689453125,0.7140708300781251,0.7492898291015625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,dalle2,800,800,0.663709375,0.63742078125,0.6896582421874999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,dalle3,800,800,0.81391875,0.79384953125,0.8345531249999999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,glide,800,800,0.80088125,0.7790205859375,0.8225892578124999,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,midjourney-v5,800,800,0.7920640625,0.7696701953124999,0.8135359765625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,stable-diffusion-1-3,800,800,0.864484375,0.8474167187499999,0.8815841015625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,stable-diffusion-1-4,800,800,0.859225,0.84208390625,0.877075859375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,stable-diffusion-2,800,800,0.57078515625,0.5431242968750001,0.59859484375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,stable-diffusion-xl,800,800,0.8354921875,0.8156498437499999,0.8547425390625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,downscale_64,macro,800,6400,0.77507001953125,0.7600929370117188,0.7902622070312499,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,dalle2,800,800,0.6754390625,0.6487432421875,0.7016377734375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,dalle3,800,800,0.95749375,0.9480904687499999,0.966163125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,glide,800,800,0.9845609375,0.9795545703124999,0.9888705078125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,midjourney-v5,800,800,0.8360078125,0.8160730859375,0.855036015625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,stable-diffusion-1-3,800,800,0.970109375,0.9630076953125,0.9766299609375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,stable-diffusion-1-4,800,800,0.972528125,0.965495078125,0.978944375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,stable-diffusion-2,800,800,0.915271875,0.9016622656250001,0.9276244921875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,stable-diffusion-xl,800,800,0.934346875,0.9227184765625001,0.945400625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q30,macro,800,6400,0.9057197265625,0.8972853662109375,0.9140675830078124,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,dalle2,800,800,0.684828125,0.65891265625,0.7109469140625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,dalle3,800,800,0.9653328125,0.9570888281250001,0.972862578125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,glide,800,800,0.993521875,0.9907919140625,0.995939140625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,midjourney-v5,800,800,0.8838015625,0.8677088671875,0.899613046875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,stable-diffusion-1-3,800,800,0.993728125,0.9912640234375,0.995940703125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,stable-diffusion-1-4,800,800,0.99435625,0.9920140234375,0.9964422265625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,stable-diffusion-2,800,800,0.9565828125,0.9472881640625,0.9654048046875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,stable-diffusion-xl,800,800,0.970028125,0.9627823828125,0.9768331640625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q65,macro,800,6400,0.9302724609374999,0.9239871191406251,0.9365521777343749,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,dalle2,800,800,0.765790625,0.7420009765625001,0.7893614453125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,dalle3,800,800,0.9672875,0.9591915625,0.97465984375,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,glide,800,800,0.9791796875,0.9732828125,0.984833046875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,midjourney-v5,800,800,0.9137765625,0.8998125,0.9269548046875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,stable-diffusion-1-3,800,800,0.9949734375,0.99238375,0.9971500390625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,stable-diffusion-1-4,800,800,0.99764375,0.9963718359375,0.9987203125,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,stable-diffusion-2,800,800,0.9589765625,0.94995453125,0.9677016015625,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,stable-diffusion-xl,800,800,0.980871875,0.9741905859375,0.986921875,5000
+robustness_community_forensics_224,robustness,Community Forensics 224,FP32,jpeg_q90,macro,800,6400,0.9448124999999999,0.9394200292968751,0.9502707275390625,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,dalle2,800,800,0.4505453125,0.423160546875,0.4787234375,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,dalle3,800,800,0.2250484375,0.20343421875,0.248114375,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,glide,800,800,0.5570671875,0.5301230859375,0.585450859375,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,midjourney-v5,800,800,0.46444375,0.436674375,0.49153906249999996,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,stable-diffusion-1-3,800,800,0.561103125,0.5324576171875001,0.5897851953125001,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,stable-diffusion-1-4,800,800,0.5581796875,0.5294270703125,0.586352578125,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,stable-diffusion-2,800,800,0.76690625,0.7441434375,0.7902534374999999,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,stable-diffusion-xl,800,800,0.63501640625,0.6079495703125,0.6620615234374999,5000
+resolution_256_cnndetection,resolution_256,CNNDetection,FP32,clean,macro,800,6400,0.52728876953125,0.5077165332031249,0.547633671875,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,dalle2,800,800,0.5487515625,0.5207369140625,0.5766962109374999,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,dalle3,800,800,0.141753125,0.12461085937500001,0.1602441796875,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,glide,800,800,0.7202171875,0.6960263671875,0.7445894531249999,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,midjourney-v5,800,800,0.455628125,0.42781070312499997,0.48364925781249996,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,stable-diffusion-1-3,800,800,0.5165921875,0.4880966015625,0.54550953125,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,stable-diffusion-1-4,800,800,0.5203171875,0.4916918359375,0.548628359375,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,stable-diffusion-2,800,800,0.70184375,0.6769432421874999,0.7276058203125,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,stable-diffusion-xl,800,800,0.652240625,0.62641328125,0.6786916015625,5000
+resolution_512_cnndetection,resolution_512,CNNDetection,FP32,clean,macro,800,6400,0.5321679687499999,0.5120180810546875,0.5528459375000001,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,dalle2,800,800,0.6866765625,0.6608356640624999,0.7124798437500001,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,dalle3,800,800,0.28006875,0.25549519531250003,0.30523035156249995,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,glide,800,800,0.824284375,0.8039015234375,0.8445026953125,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,midjourney-v5,800,800,0.369690625,0.3433494921875,0.39742566406249996,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,stable-diffusion-1-3,800,800,0.6868109375,0.660210546875,0.7124498828125,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,stable-diffusion-1-4,800,800,0.6729640625,0.6471259765625,0.698672421875,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,stable-diffusion-2,800,800,0.810215625,0.7885386328125,0.8304239062500001,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,stable-diffusion-xl,800,800,0.6499359375,0.6233181250000001,0.6770719921875,5000
+resolution_256_universalfakedetect,resolution_256,UniversalFakeDetect,FP32,clean,macro,800,6400,0.622580859375,0.6054683447265625,0.639971201171875,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,dalle2,800,800,0.880146875,0.8634962890625001,0.8968469140625001,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,dalle3,800,800,0.210671875,0.18971933593749998,0.2322296484375,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,glide,800,800,0.890253125,0.8741182421875,0.9052417578125,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,midjourney-v5,800,800,0.42625625,0.398770625,0.4545916796874999,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,stable-diffusion-1-3,800,800,0.9062828125,0.891607734375,0.9198174609374999,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,stable-diffusion-1-4,800,800,0.9092296875,0.8952258984375,0.9228580859375,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,stable-diffusion-2,800,800,0.820796875,0.800362734375,0.84071578125,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,stable-diffusion-xl,800,800,0.7489984375,0.724682109375,0.7727547656249999,5000
+resolution_512_universalfakedetect,resolution_512,UniversalFakeDetect,FP32,clean,macro,800,6400,0.7240794921875,0.7107486962890626,0.7370574462890624,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,dalle2,800,800,0.702690625,0.6776778906250001,0.7277003124999999,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,dalle3,800,800,0.90373984375,0.88927306640625,0.917889140625,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,glide,800,800,0.951540625,0.9415198046875,0.9610426171875001,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,midjourney-v5,800,800,0.881396875,0.8650542578125,0.897408046875,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,stable-diffusion-1-3,800,800,0.9846125,0.980193671875,0.9887659375,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,stable-diffusion-1-4,800,800,0.9836578125,0.979218671875,0.9879298046875,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,stable-diffusion-2,800,800,0.8773484375,0.8607699609375,0.8936498046874999,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,stable-diffusion-xl,800,800,0.9772390625,0.9713930859375,0.982753125,5000
+resolution_256_community_forensics_224,resolution_256,Community Forensics 224,FP32,clean,macro,800,6400,0.9077782226562501,0.8994119702148438,0.9163274707031249,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,dalle2,800,800,0.71309765625,0.6882868750000001,0.7378426171875,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,dalle3,800,800,0.915303125,0.9017365625,0.9286583984375,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,glide,800,800,0.947134375,0.9367606640625,0.9569523046875,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,midjourney-v5,800,800,0.8687,0.8517007812499999,0.885026875,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,stable-diffusion-1-3,800,800,0.984171875,0.9795839062499999,0.9884735546875001,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,stable-diffusion-1-4,800,800,0.9839859375,0.9795162890625001,0.9882782812500001,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,stable-diffusion-2,800,800,0.8653359375,0.8479726953125,0.8827757421875,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,stable-diffusion-xl,800,800,0.9727984375,0.9662935937499999,0.978909453125,5000
+resolution_512_community_forensics_224,resolution_512,Community Forensics 224,FP32,clean,macro,800,6400,0.90631591796875,0.897715966796875,0.9148811132812499,5000

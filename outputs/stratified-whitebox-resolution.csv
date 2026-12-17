@@ -1,0 +1,97 @@
+detector,model,attack_id,method,epsilon_255,resolution_band,resolution_label,eligible_count,success_count,asr_png,wilson_low,wilson_high,unstable_n_lt_10
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e1,fgsm,1,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e1,fgsm,1,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e1,fgsm,1,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e1,fgsm,1,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e2,fgsm,2,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e2,fgsm,2,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e2,fgsm,2,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e2,fgsm,2,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e4,fgsm,4,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e4,fgsm,4,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e4,fgsm,4,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e4,fgsm,4,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e8,fgsm,8,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e8,fgsm,8,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e8,fgsm,8,0_50_1_30mp,0.50–1.30 MP,37,36,0.972972972972973,0.861759301362695,0.9952130255480596,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,fgsm_e8,fgsm,8,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e1,pgd,1,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e1,pgd,1,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e1,pgd,1,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e1,pgd,1,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e2,pgd,2,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e2,pgd,2,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e2,pgd,2,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e2,pgd,2,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e4,pgd,4,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e4,pgd,4,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e4,pgd,4,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e4,pgd,4,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e8,pgd,8,lt_0_15mp,<0.15 MP,8,8,1.0,0.6755924351161198,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e8,pgd,8,0_15_0_50mp,0.15–0.50 MP,6,6,1.0,0.6096657120978346,1.0,True
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e8,pgd,8,0_50_1_30mp,0.50–1.30 MP,37,37,1.0,0.9059421741627975,1.0,False
+cnndetection_blur_jpg_prob0.5,CNNDetection,pgd_e8,pgd,8,gt_1_30mp,>1.30 MP,0,0,nan,nan,nan,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e1,fgsm,1,lt_0_15mp,<0.15 MP,56,51,0.9107142857142857,0.8074399861448884,0.9612578515504131,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e1,fgsm,1,0_15_0_50mp,0.15–0.50 MP,171,157,0.9181286549707602,0.8672774257867318,0.9506063928712409,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e1,fgsm,1,0_50_1_30mp,0.50–1.30 MP,330,268,0.8121212121212121,0.7664747672037773,0.8505846020180735,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e1,fgsm,1,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e2,fgsm,2,lt_0_15mp,<0.15 MP,56,52,0.9285714285714286,0.8302455193913656,0.9718739634211232,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e2,fgsm,2,0_15_0_50mp,0.15–0.50 MP,171,160,0.935672514619883,0.888496380442891,0.9637042417951364,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e2,fgsm,2,0_50_1_30mp,0.50–1.30 MP,330,273,0.8272727272727273,0.7827831132883648,0.8642305942452263,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e2,fgsm,2,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e4,fgsm,4,lt_0_15mp,<0.15 MP,56,54,0.9642857142857143,0.878812198195099,0.9901505748517636,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e4,fgsm,4,0_15_0_50mp,0.15–0.50 MP,171,161,0.9415204678362573,0.8957112624620096,0.9679282943027029,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e4,fgsm,4,0_50_1_30mp,0.50–1.30 MP,330,239,0.7242424242424242,0.673654295744195,0.7696699112695619,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e4,fgsm,4,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e8,fgsm,8,lt_0_15mp,<0.15 MP,56,45,0.8035714285714286,0.681553923735416,0.8866140432567634,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e8,fgsm,8,0_15_0_50mp,0.15–0.50 MP,171,144,0.8421052631578947,0.7800190491216297,0.8891586206894388,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e8,fgsm,8,0_50_1_30mp,0.50–1.30 MP,330,161,0.48787878787878786,0.43439888614400707,0.5416376432066005,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,fgsm_e8,fgsm,8,gt_1_30mp,>1.30 MP,3,2,0.6666666666666666,0.20765960080204768,0.9385080552796037,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e1,pgd,1,lt_0_15mp,<0.15 MP,56,56,1.0,0.9358060632812366,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e1,pgd,1,0_15_0_50mp,0.15–0.50 MP,171,171,1.0,0.9780289020315618,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e1,pgd,1,0_50_1_30mp,0.50–1.30 MP,330,330,1.0,0.9884931642874307,0.9999999999999998,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e1,pgd,1,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e2,pgd,2,lt_0_15mp,<0.15 MP,56,56,1.0,0.9358060632812366,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e2,pgd,2,0_15_0_50mp,0.15–0.50 MP,171,171,1.0,0.9780289020315618,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e2,pgd,2,0_50_1_30mp,0.50–1.30 MP,330,330,1.0,0.9884931642874307,0.9999999999999998,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e2,pgd,2,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e4,pgd,4,lt_0_15mp,<0.15 MP,56,56,1.0,0.9358060632812366,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e4,pgd,4,0_15_0_50mp,0.15–0.50 MP,171,171,1.0,0.9780289020315618,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e4,pgd,4,0_50_1_30mp,0.50–1.30 MP,330,330,1.0,0.9884931642874307,0.9999999999999998,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e4,pgd,4,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e8,pgd,8,lt_0_15mp,<0.15 MP,56,56,1.0,0.9358060632812366,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e8,pgd,8,0_15_0_50mp,0.15–0.50 MP,171,171,1.0,0.9780289020315618,1.0,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e8,pgd,8,0_50_1_30mp,0.50–1.30 MP,330,330,1.0,0.9884931642874307,0.9999999999999998,False
+universalfakedetect_clip_vitl14,UniversalFakeDetect,pgd_e8,pgd,8,gt_1_30mp,>1.30 MP,3,3,1.0,0.4385029682449545,1.0,True
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e1,fgsm,1,lt_0_15mp,<0.15 MP,90,84,0.9333333333333333,0.8620990522567448,0.9690900722541721,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e1,fgsm,1,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e1,fgsm,1,0_50_1_30mp,0.50–1.30 MP,306,305,0.9967320261437909,0.9817240533065158,0.9994228892526643,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e1,fgsm,1,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e2,fgsm,2,lt_0_15mp,<0.15 MP,90,87,0.9666666666666667,0.9065271396961013,0.9885996097771939,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e2,fgsm,2,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e2,fgsm,2,0_50_1_30mp,0.50–1.30 MP,306,305,0.9967320261437909,0.9817240533065158,0.9994228892526643,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e2,fgsm,2,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e4,fgsm,4,lt_0_15mp,<0.15 MP,90,86,0.9555555555555556,0.8912314496718777,0.9825827581472912,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e4,fgsm,4,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e4,fgsm,4,0_50_1_30mp,0.50–1.30 MP,306,302,0.9869281045751634,0.9668770311356951,0.9949051691361325,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e4,fgsm,4,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e8,fgsm,8,lt_0_15mp,<0.15 MP,90,87,0.9666666666666667,0.9065271396961013,0.9885996097771939,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e8,fgsm,8,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e8,fgsm,8,0_50_1_30mp,0.50–1.30 MP,306,294,0.9607843137254902,0.9327158661533334,0.9774270213522216,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,fgsm_e8,fgsm,8,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e1,pgd,1,lt_0_15mp,<0.15 MP,90,90,1.0,0.9590643744356733,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e1,pgd,1,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e1,pgd,1,0_50_1_30mp,0.50–1.30 MP,306,306,1.0,0.9876018566549637,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e1,pgd,1,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e2,pgd,2,lt_0_15mp,<0.15 MP,90,90,1.0,0.9590643744356733,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e2,pgd,2,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e2,pgd,2,0_50_1_30mp,0.50–1.30 MP,306,306,1.0,0.9876018566549637,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e2,pgd,2,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e4,pgd,4,lt_0_15mp,<0.15 MP,90,90,1.0,0.9590643744356733,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e4,pgd,4,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e4,pgd,4,0_50_1_30mp,0.50–1.30 MP,306,306,1.0,0.9876018566549637,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e4,pgd,4,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e8,pgd,8,lt_0_15mp,<0.15 MP,90,90,1.0,0.9590643744356733,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e8,pgd,8,0_15_0_50mp,0.15–0.50 MP,193,193,1.0,0.9804845033982734,0.9999999999999998,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e8,pgd,8,0_50_1_30mp,0.50–1.30 MP,306,306,1.0,0.9876018566549637,1.0000000000000002,False
+community_forensics_vit_small_patch16_224,Community Forensics 224,pgd_e8,pgd,8,gt_1_30mp,>1.30 MP,18,18,1.0,0.8241207763533424,1.0,False

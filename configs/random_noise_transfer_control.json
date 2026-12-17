@@ -1,0 +1,26 @@
+{
+  "protocol_id": "aigid-transfer-random-noise-control-v1",
+  "seed": 20261109,
+  "distribution": "independent_uniform_minus_epsilon_plus_epsilon",
+  "epsilon_pixel_levels": [1, 2, 4, 8],
+  "artifact_representation": "lossless_8bit_rgb_png_roundtrip",
+  "target_detector": "cnndetection_blur_jpg_prob0.5",
+  "target_checkpoint": "models/weights/cnndetection/blur_jpg_prob0.5.pth",
+  "target_baseline_dir": "outputs/cnndetection-synthbuster-clean-fp32",
+  "manifest": "data/manifests/synthbuster_raise1k.csv",
+  "transfer_overall": "outputs/transfer-overall.csv",
+  "sources": [
+    {
+      "slug": "universalfakedetect",
+      "detector": "universalfakedetect_clip_vitl14",
+      "expected_intersection_n": 44
+    },
+    {
+      "slug": "community-forensics-224",
+      "detector": "community_forensics_vit_small_patch16_224",
+      "expected_intersection_n": 37
+    }
+  ],
+  "success_criterion": "target_clean_correct_and_noisy_score_strictly_less_than_fixed_clean_threshold",
+  "comparison_methods": ["fgsm", "pgd"]
+}

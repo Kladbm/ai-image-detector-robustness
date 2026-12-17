@@ -1,0 +1,37 @@
+{
+  "protocol_id": "aigid-linf-evasion-v1",
+  "seed": 20261022,
+  "attack_space": "original_rgb_pixels_[0,1]",
+  "norm": "linf",
+  "direction": "synthetic_to_real",
+  "precision": "fp32",
+  "pilot": {
+    "split": "validation",
+    "clean_correct_synthetic_images_per_generator": 10,
+    "model_specific_selection": true,
+    "unchanged_real_images": 80,
+    "selection": "ascending_sha256(utf8(seed + ':' + image_id))"
+  },
+  "final": {
+    "split": "test",
+    "synthetic_images_per_generator": 100,
+    "unchanged_real_images": 800,
+    "selection": "ascending_sha256(utf8(seed + ':' + image_id))"
+  },
+  "epsilon_pixel_levels": [0, 1, 2, 4, 8],
+  "fgsm": {
+    "steps": 1,
+    "random_start": false
+  },
+  "pgd": {
+    "steps": 20,
+    "step_size": "2.5*epsilon/steps",
+    "random_start": true,
+    "restarts": 1
+  },
+  "fixed_clean_thresholds": {
+    "cnndetection_blur_jpg_prob0.5": 0.0021069359499961138,
+    "universalfakedetect_clip_vitl14": 0.0112855089828372,
+    "community_forensics_vit_small_patch16_224": 0.7368936538696289
+  }
+}

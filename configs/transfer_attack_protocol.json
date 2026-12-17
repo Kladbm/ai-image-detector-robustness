@@ -1,0 +1,34 @@
+{
+  "protocol_id": "aigid-transfer-evasion-v1",
+  "source_protocol_id": "aigid-linf-evasion-v1",
+  "artifact_representation": "lossless_8bit_rgb_png",
+  "artifact_identity_rule": "regenerated_sha256_must_equal_whitebox_artifact_sha256",
+  "selection": {
+    "split": "test",
+    "common_selected_images": 800,
+    "synthetic_images_per_generator": 100,
+    "generators": 8
+  },
+  "attacks": {
+    "methods": ["fgsm", "pgd"],
+    "epsilon_pixel_levels": [1, 2, 4, 8],
+    "no_target_optimization": true
+  },
+  "primary_metric": {
+    "name": "transfer_asr_png",
+    "denominator": "source_clean_correct_and_target_clean_correct",
+    "success": "target_adversarial_score_strictly_less_than_fixed_clean_threshold",
+    "confidence_interval": "wilson_95_percent"
+  },
+  "diagnostics": {
+    "report_source_whitebox_success": true,
+    "report_conditional_rate_given_source_success": true,
+    "verify_diagonal_against_whitebox": true,
+    "report_generator_breakdown": true
+  },
+  "interpretation_notes": [
+    "FGSM is the primary gradient-transfer analysis because it has no random start.",
+    "PGD evaluates transfer of the complete fixed procedure, including its random start.",
+    "For crop-based source models, PGD random noise outside the visible crop is not optimized by the source model and may affect a target model."
+  ]
+}

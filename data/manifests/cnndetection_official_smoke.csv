@@ -1,0 +1,5 @@
+image_id,path,label,generator,split,dataset
+official-real-validation,../../tmp/smoke/cnndetection/real.png,0,real,validation,official-smoke-not-for-results
+official-fake-validation,../../tmp/smoke/cnndetection/fake.png,1,official-example,validation,official-smoke-not-for-results
+official-real-test,../../tmp/smoke/cnndetection/real.png,0,real,test,official-smoke-not-for-results
+official-fake-test,../../tmp/smoke/cnndetection/fake.png,1,official-example,test,official-smoke-not-for-results

@@ -1,0 +1,29 @@
+{
+  "reference_run": "outputs/cnndetection-synthbuster-clean-fp32",
+  "batched_run": "outputs/cnndetection-synthbuster-robustness-fp32",
+  "condition": "clean",
+  "score_count": 9000,
+  "maximum_absolute_score_difference": 0.0026096105575561523,
+  "mean_absolute_score_difference": 0.000009422616611681115,
+  "reference_threshold": 0.0021069359499961138,
+  "batched_threshold": 0.002110270084813237,
+  "test_decision_count": 7200,
+  "test_decision_disagreements": 0,
+  "maximum_metric_differences": {
+    "roc_auc": 0.000025000000000052758,
+    "average_precision": 0.000017903124342466548,
+    "balanced_accuracy": 0.0,
+    "f1": 0.0
+  },
+  "macro_metrics": {
+    "reference_roc_auc": 0.41107314453125,
+    "batched_roc_auc": 0.41107431640625,
+    "reference_average_precision": 0.4557705543674707,
+    "batched_average_precision": 0.4557706909536793,
+    "reference_balanced_accuracy": 0.484921875,
+    "batched_balanced_accuracy": 0.484921875,
+    "reference_f1": 0.10653660572102099,
+    "batched_f1": 0.10653660572102099
+  },
+  "interpretation": "Batched FP32 inference changes some continuous scores slightly but causes no test decision disagreements and only negligible ranking-metric differences."
+}

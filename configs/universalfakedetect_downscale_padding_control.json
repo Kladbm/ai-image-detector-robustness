@@ -1,0 +1,25 @@
+{
+  "protocol_id": "ufd-downscale-padding-control-v1",
+  "manifest": "data/manifests/synthbuster_raise1k.csv",
+  "original_scores": "outputs/universalfakedetect-synthbuster-robustness-amp/scores.csv",
+  "original_metadata": "outputs/universalfakedetect-synthbuster-robustness-amp/metadata.json",
+  "checkpoint": "models/weights/universalfakedetect/fc_weights.pth",
+  "backbone_checkpoint": "models/weights/clip/ViT-L-14.pt",
+  "output_dir": "outputs/universalfakedetect-downscale-padding-control",
+  "device": "cuda",
+  "use_amp": true,
+  "evaluation_split": "test",
+  "crop_size": 224,
+  "conditions": [
+    {
+      "original_condition": "downscale_112",
+      "short_side": 112,
+      "control_condition": "downscale_112__upscale_224_before_crop"
+    },
+    {
+      "original_condition": "downscale_64",
+      "short_side": 64,
+      "control_condition": "downscale_64__upscale_224_before_crop"
+    }
+  ]
+}

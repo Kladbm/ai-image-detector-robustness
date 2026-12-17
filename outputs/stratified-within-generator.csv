@@ -1,0 +1,13 @@
+detector,model,generator,generator_label,count,unique_resolution_count,min_megapixels,max_megapixels,spearman_log2_area_score
+cnndetection_blur_jpg_prob0.5,CNNDetection,dalle3,DALL-E 3,800,3,1.048576,1.835008,0.24054886873733874
+cnndetection_blur_jpg_prob0.5,CNNDetection,midjourney-v5,Midjourney v5,800,4,1.204224,1.21856,0.04207946957945237
+cnndetection_blur_jpg_prob0.5,CNNDetection,stable-diffusion-2,SD 2,800,26,0.946176,1.048576,0.007881145855411354
+cnndetection_blur_jpg_prob0.5,CNNDetection,stable-diffusion-xl,SDXL,800,26,0.946176,1.048576,-0.005895965169659514
+universalfakedetect_clip_vitl14,UniversalFakeDetect,dalle3,DALL-E 3,800,3,1.048576,1.835008,0.07660296698247304
+universalfakedetect_clip_vitl14,UniversalFakeDetect,midjourney-v5,Midjourney v5,800,4,1.204224,1.21856,0.039291557022066444
+universalfakedetect_clip_vitl14,UniversalFakeDetect,stable-diffusion-2,SD 2,800,26,0.946176,1.048576,0.12529463692572582
+universalfakedetect_clip_vitl14,UniversalFakeDetect,stable-diffusion-xl,SDXL,800,26,0.946176,1.048576,0.006089121200400381
+community_forensics_vit_small_patch16_224,Community Forensics 224,dalle3,DALL-E 3,800,3,1.048576,1.835008,0.04692135558345059
+community_forensics_vit_small_patch16_224,Community Forensics 224,midjourney-v5,Midjourney v5,800,4,1.204224,1.21856,0.1069092984668059
+community_forensics_vit_small_patch16_224,Community Forensics 224,stable-diffusion-2,SD 2,800,26,0.946176,1.048576,-0.06572135240990729
+community_forensics_vit_small_patch16_224,Community Forensics 224,stable-diffusion-xl,SDXL,800,26,0.946176,1.048576,-0.06255224929997028

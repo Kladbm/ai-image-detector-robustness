@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "source": "https://huggingface.co/datasets/sywang/CNNDetection/resolve/2dd6d95d4333188b8616f3d34970ea800ca1e339/progan_testset.zip",
+  "archive": "data\\raw\\forensynths\\progan_testset.zip",
+  "archive_sha256": "206c39e2b12395680c50cc631cfeecc6ca51db0cb1ac543b0a9558e4a11e7d8b",
+  "selection": "sha256(seed:archive_member), first 50 per category and label",
+  "seed": 20261023,
+  "category_count": 20,
+  "validation_per_category_and_label": 10,
+  "test_per_category_and_label": 40,
+  "row_count": 2000,
+  "split_counts": {
+    "test": 1600,
+    "validation": 400
+  },
+  "label_counts": {
+    "0": 1000,
+    "1": 1000
+  },
+  "manifest": "data\\manifests\\forensynths_progan_sanity.csv",
+  "manifest_sha256": "c73c6b874b79317d612c83796f1fe0353b1986a240ed21024e96874ebe39ebe1"
+}

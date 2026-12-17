@@ -1,0 +1,12 @@
+{
+  "protocol_id": "aigid-resolution-control-256-v1",
+  "seed": 20261023,
+  "source_preprocess": {
+    "name": "center_square_resize",
+    "size": 256,
+    "interpolation": "bicubic"
+  },
+  "conditions": [
+    {"name": "clean"}
+  ]
+}

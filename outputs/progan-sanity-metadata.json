@@ -1,0 +1,17 @@
+{
+  "created_at_utc": "2026-10-24T09:28:11.092711+00:00",
+  "status": "complete",
+  "protocol": "official_progan_20_category_sanity_v1",
+  "seed": 20261023,
+  "bootstrap_replicates": 5000,
+  "predefined_minimum_auc": 0.99,
+  "manifest_sha256": "c73c6b874b79317d612c83796f1fe0353b1986a240ed21024e96874ebe39ebe1",
+  "inputs": {
+    "outputs\\cnndetection-forensynths-progan-sanity-fp32\\scores.csv": "cf988296685a043cc345781e0a020b7a41b45dd5146fb7537d04ef5f47b7a459",
+    "outputs\\universalfakedetect-forensynths-progan-sanity-fp32\\scores.csv": "851ab54fcff4bc72a41f8a3ee0219c15b621c36c124628c7a63cfffe466bba81"
+  },
+  "outputs": {
+    "progan-sanity-comparison.csv": "78ddf613df0d72e740f3409c4ab28b95e48476de0036de6d86113ba3dedb5df5",
+    "progan-sanity-comparison.md": "d744461aff8ee7d0c713df53c157ad9bb81558a2bdf5c584f8bd976dfe89f501"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "seed": 20261015,
+  "conditions": [
+    {"name": "clean"},
+    {"name": "jpeg", "quality": 90},
+    {"name": "jpeg", "quality": 65},
+    {"name": "jpeg", "quality": 30},
+    {"name": "gaussian_blur", "sigma": 1.0},
+    {"name": "gaussian_blur", "sigma": 3.0},
+    {"name": "gaussian_blur", "sigma": 5.0},
+    {"name": "downscale", "short_side": 112},
+    {"name": "downscale", "short_side": 64},
+    {"name": "center_crop", "fraction": 0.9},
+    {"name": "center_crop", "fraction": 0.7},
+    {
+      "name": "chain",
+      "steps": [
+        {"name": "downscale", "short_side": 112},
+        {"name": "jpeg", "quality": 65}
+      ]
+    },
+    {
+      "name": "chain",
+      "steps": [
+        {"name": "center_crop", "fraction": 0.7},
+        {"name": "downscale", "short_side": 112},
+        {"name": "jpeg", "quality": 30}
+      ]
+    }
+  ]
+}
+
